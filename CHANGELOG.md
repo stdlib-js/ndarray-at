@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-20)
+## Unreleased (2026-11-27)
 
 <section class="bug-fixes">
 
@@ -22,6 +22,7 @@
 
 <details>
 
+-   [`283d0b4`](https://github.com/stdlib-js/stdlib/commit/283d0b4f2f4645f184c8de5bd535259f6be9336c) - **test:** use dedicated zero-dimensional tensor constructor in `ndarray/at` [(#16850)](https://github.com/stdlib-js/stdlib/pull/16850) _(by Anshu Raj Bisoyi)_
 -   [`aedcf13`](https://github.com/stdlib-js/stdlib/commit/aedcf1310cfe8c323ca03bf52d5f27021f5b8927) - **fix:** wrap `RangeError` messages with `format` [(#12912)](https://github.com/stdlib-js/stdlib/pull/12912) _(by Philipp Burckhardt, Athan Reines)_
 
 </details>
@@ -34,8 +35,9 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
+-   Anshu Raj Bisoyi
 -   Athan Reines
 -   Philipp Burckhardt
 
